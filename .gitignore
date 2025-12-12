@@ -7,10 +7,8 @@ node_modules/
 .expo/
 dist/
 web-build/
-expo-env.d.ts
 
 # Native
-.kotlin/
 *.orig.*
 *.jks
 *.p8
@@ -32,10 +30,13 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+.env.*
+!.env.example
+
+# sensitive config files
+app.json.local
+app.local.json
 
 # typescript
 *.tsbuildinfo
-
-# generated native folders
-/ios
-/android
